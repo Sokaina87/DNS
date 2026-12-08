@@ -170,3 +170,4 @@ tests/                   tests unitaires (EAR/MAR, signe de la pose, PERCLOS, ni
 - Les seuils par défaut viennent de la littérature (P80, PERCLOS 15 %, micro-sommeil
   1,5 s) : à ajuster sur l'ensemble de validation, jamais sur l'ensemble de test.
 # DMS
+# DNS
