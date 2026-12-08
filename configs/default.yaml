@@ -1,0 +1,25 @@
+# Exemple de surcharge de configuration (toutes les clés sont optionnelles).
+# Valeurs par défaut : dms/config.py
+calibration:
+  duration_s: 8.0
+  ear_ratio: 0.72          # seuil EAR = 0.72 × EAR ouvert (sans phase yeux fermés)
+  ear_interp: 0.35         # avec phase yeux fermés : fermé + 0.35 × (ouvert − fermé)
+  pitch_delta_deg: 15.0
+  roll_delta_deg: 18.0
+indicators:
+  perclos_window_s: 60.0
+  perclos_critical: 0.15
+  microsleep_s: 1.5
+  yawn_min_duration_s: 1.2
+  yawn_critical_count: 3
+  nod_critical_count: 3
+  head_down_critical_s: 2.0
+score:
+  w_eye: 0.70
+  w_yawn: 0.40
+  w_head: 0.60
+  level_thresholds: [30, 55, 75]
+preprocess:
+  night_mode: auto         # auto | on | off
+  low_light_threshold: 70
+eye_model: ear             # ear | cnn

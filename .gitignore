@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/
+results/
+profiles/
+models/*.pt
+*.mp4
+*.avi
